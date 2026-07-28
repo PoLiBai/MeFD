@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+message: "If you use this software, please cite it using the metadata below."
+title: "Multi-Grained Power Transformer Fault Diagnosis Based on Enhanced Features of Dissolved Gas"
+type: software
+authors:
+  - family-names: Meng
+    given-names: Chenxu
+  - family-names: Fan
+    given-names: Dehe
+  - family-names: Wu
+    given-names: Mianting
+  - family-names: Yu
+    given-names: Tianzuo
+  - family-names: Xue
+    given-names: Bowen
+  - family-names: Lu
+    given-names: Yunan
